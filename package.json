@@ -1,0 +1,26 @@
+{
+  "name": "auth0-nextjs-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@auth0/nextjs-auth0": "^3.8.0",
+    "@prisma/client": "^6.13.0",
+    "next": "^14.2.25",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.25",
+    "postcss": "^8",
+    "prisma": "^6.13.0",
+    "tailwindcss": "^3"
+  }
+}
